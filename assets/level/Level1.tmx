@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.10.2" orientation="orthogonal" renderorder="right-down" width="20" height="10" tilewidth="64" tileheight="64" infinite="0" nextlayerid="6" nextobjectid="25">
+ <tileset firstgid="1" name="fusetfloor" tilewidth="64" tileheight="64" tilecount="90" columns="9">
+  <image source="fusetfloor.png" width="576" height="640"/>
+ </tileset>
+ <tileset firstgid="91" name="fusetcollision" tilewidth="64" tileheight="64" tilecount="240" columns="24">
+  <image source="fusetcollision.png" width="1536" height="640"/>
+ </tileset>
+ <tileset firstgid="331" name="fusetdecor" tilewidth="64" tileheight="64" tilecount="144" columns="24">
+  <image source="fusetdecor.png" width="1536" height="384"/>
+ </tileset>
+ <layer id="1" name="layer0" width="20" height="10">
+  <data encoding="csv">
+6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,
+6,6,6,6,6,6,86,6,6,6,6,6,6,6,33,67,86,68,69,6,
+6,6,6,67,6,6,6,6,6,69,6,6,6,6,6,76,6,6,78,6,
+6,6,6,6,6,6,6,6,6,76,6,6,6,6,6,78,6,6,76,6,
+6,6,6,76,6,6,6,6,6,6,6,6,6,6,6,85,68,86,87,6,
+6,6,4,23,33,6,6,6,23,6,6,6,6,49,6,6,6,78,6,6,
+6,6,24,87,4,6,6,6,6,76,6,6,6,6,6,6,6,6,6,6,
+6,6,41,4,33,6,6,6,6,6,6,32,6,6,6,6,6,6,6,6,
+6,6,6,6,6,6,6,6,6,6,85,6,68,86,6,6,6,87,31,6,
+6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6
+</data>
+ </layer>
+ <layer id="2" name="layer1" width="20" height="10">
+  <data encoding="csv">
+102,104,104,104,104,152,104,104,104,104,104,102,102,104,104,104,104,152,104,102,
+106,0,0,0,0,0,0,0,0,0,0,105,106,0,0,0,0,0,0,105,
+106,0,0,0,0,0,0,0,0,0,0,105,106,0,0,0,0,0,0,105,
+154,0,0,0,0,0,123,99,224,0,0,105,106,0,0,0,0,0,0,105,
+106,0,0,0,0,0,148,0,0,0,0,105,106,0,0,0,0,0,0,105,
+106,0,0,0,0,0,100,0,0,197,0,105,106,0,0,0,0,0,0,153,
+106,0,0,0,0,0,148,0,0,0,0,201,104,103,124,0,0,0,0,105,
+154,0,0,0,0,0,196,0,0,149,0,0,0,174,104,0,0,0,0,105,
+106,0,0,0,0,219,202,0,0,0,0,0,0,0,0,0,0,0,0,105,
+126,99,99,103,103,198,198,103,103,103,199,102,103,103,103,103,151,103,103,102
+</data>
+ </layer>
+ <layer id="3" name="layer2" width="20" height="10">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,344,0,0,0,0,0,0,339,0,0,
+435,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+459,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,340,0,0,0,412,0,0,0,0,0,0,0,
+0,0,0,0,0,0,344,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,343,0,392,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,387,0,0,0,0,0,0,0,0,0,0,
+339,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,343,0,0,0,0,0,0,0,0,0,418
+</data>
+ </layer>
+ <objectgroup id="5" name="object1">
+  <object id="14" name="Player" x="217.333" y="477.333">
+   <point/>
+  </object>
+  <object id="18" name="Lever" x="509.333" y="318" width="64" height="64" rotation="180">
+   <properties>
+    <property name="channel" type="int" value="1"/>
+    <property name="varant" type="int" value="1"/>
+   </properties>
+  </object>
+  <object id="19" name="Door" x="709.333" y="446" width="60" height="128">
+   <properties>
+    <property name="Open" type="bool" value="false"/>
+    <property name="channel" type="int" value="1"/>
+    <property name="variant" type="int" value="1"/>
+   </properties>
+  </object>
+  <object id="20" name="LevelExit" x="1024" y="128.5" width="128" height="128">
+   <properties>
+    <property name="location" value="Level2"/>
+    <property name="variant" type="int" value="1"/>
+   </properties>
+  </object>
+  <object id="22" name="Crystal" x="498" y="60.6667" width="64" height="64">
+   <properties>
+    <property name="variant" type="int" value="1"/>
+   </properties>
+   <ellipse/>
+  </object>
+  <object id="23" name="Crystal" x="418.667" y="126.667" width="64" height="64">
+   <properties>
+    <property name="variant" type="int" value="1"/>
+   </properties>
+   <ellipse/>
+  </object>
+  <object id="24" name="Crystal" x="562" y="113.333" width="64" height="64">
+   <properties>
+    <property name="variant" type="int" value="1"/>
+   </properties>
+   <ellipse/>
+  </object>
+ </objectgroup>
+</map>

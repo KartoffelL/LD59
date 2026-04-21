@@ -26,7 +26,7 @@ public class TeaVMBuilder {
                 .setHtmlTitle("SpicyHotChocolate5")
 //                .setWebAssembly(true) // Uncomment this line to use WASM output instead of JavaScript output.
                 .setStartJettyAfterBuild(startJetty)
-                .setJettyPort(8080)
+                .setJettyPort(7650)
         )
             .addAssets(new AssetFileHandle("../assets"))
             .setOptimizationLevel(debug ? TeaVMOptimizationLevel.SIMPLE : TeaVMOptimizationLevel.ADVANCED)

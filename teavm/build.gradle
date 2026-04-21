@@ -7,20 +7,21 @@ project.ext.mainClassName = "io.github.kartoffell.teavm.TeaVMBuilder"
 eclipse.project.name = appName + "-teavm"
 
 // This must be at least 11, and no higher than the JDK version this project is built with.
-java.targetCompatibility = "24"
+java.targetCompatibility = "25"
 // This should probably be equal to targetCompatibility, above. This only affects the TeaVM module.
-java.sourceCompatibility = "24"
+java.sourceCompatibility = "25"
 
 
 dependencies {
   implementation "com.badlogicgames.gdx:gdx-box2d-gwt:$gdxVersion"
   implementation "com.github.xpenatan.gdx-teavm:backend-web:$gdxTeaVMVersion"
+//  implementation "com.crashinvaders.vfx:gdx-vfx-gwt:0.5.4"
   implementation project(':core')
 
 }
 
 tasks.register("runRelease", JavaExec) {
-  description = "Run the TeaVM application hosted via a local Jetty server at http://localhost:8080/"
+  description = "Run the TeaVM application hosted via a local Jetty server at http://localhost:7650/"
   group("application")
   dependsOn(classes)
   mainClass.set(project.mainClassName)
@@ -29,7 +30,7 @@ tasks.register("runRelease", JavaExec) {
 }
 
 tasks.register("runDebug", JavaExec) {
-  description = "Run the TeaVM application with debug enabled hosted via a local Jetty server at http://localhost:8080/"
+  description = "Run the TeaVM application with debug enabled hosted via a local Jetty server at http://localhost:7650/"
   group("application")
   dependsOn(classes)
   mainClass.set(project.mainClassName)

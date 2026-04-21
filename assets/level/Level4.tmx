@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.10.2" orientation="orthogonal" renderorder="right-down" width="25" height="20" tilewidth="64" tileheight="64" infinite="0" nextlayerid="5" nextobjectid="49">
+ <tileset firstgid="1" name="fusetcollision" tilewidth="64" tileheight="64" tilecount="240" columns="24">
+  <image source="fusetcollision.png" width="1536" height="640"/>
+ </tileset>
+ <tileset firstgid="241" name="fusetfloor" tilewidth="64" tileheight="64" tilecount="90" columns="9">
+  <image source="fusetfloor.png" width="576" height="640"/>
+ </tileset>
+ <tileset firstgid="331" name="fusetdecor" tilewidth="64" tileheight="64" tilecount="144" columns="24">
+  <image source="fusetdecor.png" width="1536" height="384"/>
+ </tileset>
+ <layer id="1" name="layer0" width="25" height="20">
+  <data encoding="csv">
+249,249,249,249,249,249,249,249,249,249,249,249,249,249,249,249,249,249,249,249,249,249,249,249,249,
+249,249,249,249,249,249,249,249,249,247,249,249,267,249,249,249,249,249,249,249,249,249,249,249,249,
+249,249,249,249,249,249,249,294,249,249,283,249,249,249,249,284,249,249,249,249,249,249,249,249,249,
+249,249,249,249,249,249,249,294,265,311,249,249,249,328,249,249,249,249,249,249,249,249,249,249,249,
+249,249,249,249,249,249,249,249,249,249,249,249,249,249,249,249,249,249,249,249,249,249,249,249,249,
+249,274,249,249,249,249,249,249,329,249,249,249,249,249,249,248,249,249,267,249,249,274,249,249,249,
+249,249,249,249,249,267,249,310,249,249,249,249,249,293,249,312,247,249,249,249,249,249,249,249,249,
+249,249,274,249,249,276,267,249,249,249,249,0,249,249,249,247,249,249,249,249,328,249,249,249,249,
+249,249,321,249,249,249,267,285,293,249,249,0,249,249,319,249,257,330,249,249,249,249,284,249,249,
+249,247,249,256,249,249,248,284,248,249,249,0,249,249,267,249,249,249,249,249,293,249,249,249,249,
+249,249,249,249,249,249,321,249,267,249,249,0,249,249,249,249,292,267,249,249,249,249,249,249,249,
+249,249,266,249,249,249,257,249,249,249,249,0,249,249,249,328,267,249,249,249,249,249,249,249,249,
+249,249,249,249,249,249,249,311,249,249,249,249,274,249,249,249,321,249,249,249,249,249,249,249,249,
+249,249,249,249,249,249,249,294,249,249,249,249,249,249,249,265,267,249,249,249,249,249,249,249,249,
+249,328,249,249,249,249,258,249,249,249,265,249,249,249,249,267,258,249,249,249,249,249,248,249,249,
+249,249,249,249,249,249,276,258,249,249,249,0,249,249,249,285,294,266,249,249,249,249,249,249,249,
+249,249,249,247,249,248,249,330,249,249,249,0,249,249,267,285,294,312,249,249,249,249,249,249,249,
+249,249,249,249,249,276,267,249,249,249,249,0,249,249,267,249,294,249,249,249,249,249,249,249,249,
+249,249,247,249,249,249,267,267,275,249,249,249,249,249,249,292,249,249,249,249,249,249,249,249,249,
+249,249,249,249,249,249,249,249,249,249,249,249,249,249,249,249,249,249,249,249,249,249,249,249,249
+</data>
+ </layer>
+ <layer id="2" name="layer1" width="25" height="20">
+  <data encoding="csv">
+20,20,20,20,19,120,68,68,68,70,70,70,70,70,68,68,68,137,117,42,20,20,20,20,20,
+20,20,20,20,19,120,68,70,91,0,0,0,0,0,92,70,68,119,19,44,46,20,20,20,20,
+20,20,20,20,19,120,72,0,0,0,0,0,0,0,0,0,71,119,19,20,20,20,20,20,20,
+118,118,118,118,118,139,72,0,0,0,41,21,42,0,0,0,71,140,118,118,118,118,118,118,118,
+68,70,70,70,68,68,91,0,0,41,22,22,22,42,0,0,92,70,70,117,70,70,70,70,68,
+72,0,0,0,71,91,0,0,0,47,0,0,0,47,0,0,0,0,0,18,0,0,0,0,71,
+72,0,0,0,66,0,0,0,0,0,44,22,43,0,0,0,0,0,0,0,0,0,0,0,71,
+72,0,0,0,66,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,71,
+72,0,0,0,66,0,0,0,0,48,0,0,0,48,0,0,0,0,0,18,0,0,0,89,68,
+72,0,0,0,66,0,0,0,0,18,0,0,0,18,0,0,0,0,0,18,0,96,0,71,68,
+72,0,0,0,66,0,0,0,0,18,0,0,0,18,0,0,0,0,89,118,69,68,69,68,68,
+72,0,0,0,66,0,0,0,0,18,0,0,0,18,0,0,0,0,71,68,68,68,70,70,68,
+72,0,0,0,66,0,0,0,0,18,0,0,0,18,0,0,0,0,71,68,68,91,0,0,71,
+72,0,0,0,66,0,0,0,0,18,0,0,0,18,0,0,0,0,71,68,72,0,0,0,71,
+72,0,0,0,95,0,0,0,0,18,0,0,0,18,0,0,0,0,71,68,72,0,0,0,71,
+72,0,0,0,0,0,0,0,0,18,0,0,0,18,0,0,0,0,92,70,91,0,0,0,71,
+72,0,0,0,0,0,0,0,0,18,0,0,0,18,0,0,0,0,0,0,0,0,0,0,71,
+72,0,0,0,0,0,0,0,0,18,0,0,0,18,0,0,0,0,89,69,90,0,0,0,71,
+72,0,0,0,0,0,0,0,0,18,0,0,0,18,0,0,0,0,71,68,72,0,0,0,71,
+68,69,69,69,69,69,69,69,69,114,69,69,69,114,69,69,69,69,68,68,68,69,69,69,68
+</data>
+ </layer>
+ <layer id="3" name="layer2" width="25" height="20">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,354,354,348,0,351,0,0,0,471,472,0,0,0,0,0,
+0,0,0,0,471,472,354,0,347,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,449,450,0,0,0,0,468,0,0,0,0,471,472,0,
+0,471,472,0,468,0,0,0,0,0,394,473,474,0,0,0,354,0,0,471,472,0,468,0,0,
+0,0,0,0,354,349,0,0,0,0,0,0,0,447,0,0,354,354,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,447,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,350,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,354,
+354,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,354,
+0,0,0,0,352,0,0,0,0,448,0,0,0,0,0,0,0,0,0,446,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,447,0,0,0,446,0,0,0,0,0,470,0,354,0,0,0,
+0,0,0,0,354,0,0,0,0,468,0,0,0,470,0,0,0,0,0,0,0,354,0,354,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,444,0,0,0,0,0,354,0,351,0,0,0,
+354,0,0,0,0,0,0,0,0,446,0,0,0,0,0,0,0,0,348,0,0,0,0,0,0,
+354,0,0,0,0,0,0,0,0,470,0,0,0,444,0,0,0,0,0,347,0,0,0,0,0,
+0,0,0,0,354,0,0,0,0,0,0,0,0,0,0,0,0,0,354,354,354,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,446,0,0,0,0,354,0,0,0,0,0,0,
+353,0,0,0,0,0,0,0,0,0,0,0,0,470,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,447,0,0,0,0,0,0,352,0,0,0,0,
+0,0,0,354,0,0,0,350,0,0,0,0,0,0,0,352,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <objectgroup id="4" name="object1">
+  <object id="1" name="Glasswall" x="704.666" y="455.5" width="64" height="496.5"/>
+  <object id="2" name="Player" x="158.667" y="398.667">
+   <point/>
+  </object>
+  <object id="4" name="Crystal" x="285" y="1097" width="64" height="64" rotation="-90">
+   <properties>
+    <property name="variant" type="int" value="1"/>
+   </properties>
+   <ellipse/>
+  </object>
+  <object id="5" name="Crystal" x="206" y="982" width="64" height="64" rotation="-30">
+   <properties>
+    <property name="variant" type="int" value="1"/>
+   </properties>
+   <ellipse/>
+  </object>
+  <object id="6" name="Crystal" x="207" y="1138" width="64" height="64" rotation="-125">
+   <properties>
+    <property name="variant" type="int" value="1"/>
+   </properties>
+   <ellipse/>
+  </object>
+  <object id="7" name="Crystal" x="253" y="1123" width="64" height="64" rotation="30">
+   <properties>
+    <property name="variant" type="int" value="1"/>
+   </properties>
+   <ellipse/>
+  </object>
+  <object id="8" name="Crystal" x="117" y="1193" width="64" height="64" rotation="240">
+   <properties>
+    <property name="variant" type="int" value="1"/>
+   </properties>
+   <ellipse/>
+  </object>
+  <object id="9" name="Crystal" x="114" y="970" width="64" height="64" rotation="10">
+   <properties>
+    <property name="variant" type="int" value="1"/>
+   </properties>
+   <ellipse/>
+  </object>
+  <object id="10" name="Conductor" x="703.833" y="1154.08" width="64" height="64">
+   <properties>
+    <property name="sendchannel" type="int" value="1"/>
+    <property name="variant" type="int" value="1"/>
+   </properties>
+  </object>
+  <object id="11" name="Glasswall" x="701.334" y="955.75" width="68" height="187.833"/>
+  <object id="15" name="Glasswall" x="1150.67" y="1017.75" width="192" height="84.1663"/>
+  <object id="20" name="Crystal" x="1372.11" y="1081.43" width="64" height="64" rotation="-125">
+   <properties>
+    <property name="variant" type="int" value="2"/>
+   </properties>
+   <ellipse/>
+  </object>
+  <object id="21" name="Crystal" x="1452.09" y="1051.13" width="64" height="64" rotation="312.76">
+   <properties>
+    <property name="variant" type="int" value="2"/>
+   </properties>
+   <ellipse/>
+  </object>
+  <object id="22" name="Crystal" x="1406.91" y="987.57" width="64" height="64" rotation="338.848">
+   <properties>
+    <property name="variant" type="int" value="2"/>
+   </properties>
+   <ellipse/>
+  </object>
+  <object id="23" name="Conductor" x="1410.67" y="767.997" width="64" height="64">
+   <properties>
+    <property name="recievechannel" type="int" value="1"/>
+    <property name="variant" type="int" value="2"/>
+   </properties>
+  </object>
+  <object id="24" name="Lever" x="1466.8" y="1180.27" width="64" height="64" rotation="-180">
+   <properties>
+    <property name="channel" type="int" value="7"/>
+    <property name="variant" type="int" value="2"/>
+   </properties>
+  </object>
+  <object id="25" name="Door" x="1217.67" y="385" width="60" height="128">
+   <properties>
+    <property name="Open" type="bool" value="false"/>
+    <property name="channel" type="int" value="7"/>
+    <property name="variant" type="int" value="2"/>
+   </properties>
+  </object>
+  <object id="26" name="LevelExit" x="1401.33" y="372" width="128" height="128">
+   <properties>
+    <property name="location" value="Level5"/>
+    <property name="variant" type="int" value="3"/>
+   </properties>
+  </object>
+  <object id="27" name="Metallwall" x="640" y="512" width="64" height="64"/>
+  <object id="28" name="Metallwall" x="639.455" y="638.545" width="64" height="64"/>
+  <object id="29" name="Metallwall" x="639.818" y="574" width="64" height="64"/>
+  <object id="30" name="Metallwall" x="640.606" y="703.061" width="64" height="64"/>
+  <object id="31" name="Metallwall" x="765.061" y="769.272" width="64" height="64"/>
+  <object id="32" name="Metallwall" x="636" y="1095" width="64" height="64"/>
+  <object id="33" name="Metallwall" x="639.333" y="834.667" width="64" height="64"/>
+  <object id="34" name="Metallwall" x="639.333" y="964.667" width="64" height="64"/>
+  <object id="35" name="Metallwall" x="769.667" y="512.333" width="64" height="64"/>
+  <object id="36" name="Metallwall" x="769.122" y="638.878" width="64" height="64"/>
+  <object id="37" name="Metallwall" x="769.485" y="574.333" width="64" height="64"/>
+  <object id="38" name="Metallwall" x="770.273" y="703.394" width="64" height="64"/>
+  <object id="39" name="Metallwall" x="772.334" y="902" width="64" height="64"/>
+  <object id="40" name="Metallwall" x="769" y="835" width="64" height="64"/>
+  <object id="41" name="Metallwall" x="769" y="965" width="64" height="64"/>
+  <object id="42" name="Metallwall" x="637.333" y="1028" width="64" height="64"/>
+  <object id="43" name="Metallwall" x="639" y="1158" width="64" height="64"/>
+  <object id="44" name="Metallwall" x="637" y="768.333" width="64" height="64"/>
+  <object id="45" name="Metallwall" x="640.333" y="898.333" width="64" height="64"/>
+  <object id="46" name="Metallwall" x="770" y="1032.67" width="64" height="64"/>
+  <object id="47" name="Metallwall" x="771.333" y="1098.67" width="64" height="64"/>
+  <object id="48" name="Metallwall" x="768.667" y="1158" width="64" height="64"/>
+ </objectgroup>
+</map>

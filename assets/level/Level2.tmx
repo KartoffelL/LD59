@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.10.2" orientation="orthogonal" renderorder="right-down" width="25" height="15" tilewidth="64" tileheight="64" infinite="0" nextlayerid="5" nextobjectid="14">
+ <tileset firstgid="1" name="fusetfloor" tilewidth="64" tileheight="64" tilecount="90" columns="9">
+  <image source="fusetfloor.png" width="576" height="640"/>
+ </tileset>
+ <tileset firstgid="91" name="fusetcollision" tilewidth="64" tileheight="64" tilecount="240" columns="24">
+  <image source="fusetcollision.png" width="1536" height="640"/>
+ </tileset>
+ <tileset firstgid="331" name="fusetdecor" tilewidth="64" tileheight="64" tilecount="144" columns="24">
+  <image source="fusetdecor.png" width="1536" height="384"/>
+ </tileset>
+ <layer id="1" name="layer0" width="25" height="15">
+  <data encoding="csv">
+6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,
+6,6,6,6,6,6,5,6,6,6,6,5,14,6,6,6,6,6,6,6,6,6,6,6,6,
+6,6,6,6,6,6,6,40,6,6,6,31,6,6,6,6,6,6,6,6,6,6,4,6,6,
+6,6,6,5,6,6,6,42,6,6,6,6,67,6,6,6,6,41,6,6,86,6,6,6,6,
+6,6,6,15,6,76,6,23,6,6,6,6,6,6,6,40,68,6,87,6,6,6,6,69,6,
+6,6,6,67,6,6,31,6,6,6,6,15,50,6,6,6,6,31,6,6,6,6,6,6,6,
+6,6,32,6,6,42,6,6,6,6,6,6,6,6,6,5,6,6,6,6,6,6,6,6,6,
+6,6,6,6,49,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,14,6,6,6,6,
+6,6,6,5,6,78,6,6,6,6,6,33,76,6,6,6,6,6,6,6,6,6,67,6,6,
+6,6,6,6,6,50,6,6,6,6,6,6,6,6,6,6,6,6,42,6,86,32,6,40,6,
+6,6,6,6,6,6,6,6,6,6,6,6,6,69,6,6,6,6,6,15,6,6,6,68,6,
+6,31,6,6,76,6,6,15,6,6,6,50,6,15,6,6,6,6,6,6,6,6,6,6,6,
+6,6,15,6,6,40,6,68,6,6,6,6,6,6,6,6,6,6,6,85,6,6,6,6,6,
+6,6,6,6,6,6,5,6,6,6,6,6,33,87,6,6,6,6,6,49,6,6,87,33,6,
+6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6
+</data>
+ </layer>
+ <layer id="2" name="layer1" width="25" height="15">
+  <data encoding="csv">
+102,102,102,104,200,200,104,152,104,102,102,104,104,102,104,104,104,104,102,102,152,104,104,104,124,
+102,102,106,0,0,0,0,0,0,105,106,0,0,196,0,0,0,0,126,106,0,0,0,0,105,
+102,102,173,0,0,0,0,0,0,249,106,0,0,100,0,0,0,0,0,225,0,0,0,0,105,
+102,125,0,0,0,0,0,0,0,105,106,0,0,0,0,0,0,0,101,0,0,0,0,0,105,
+154,0,0,0,0,0,0,0,0,105,106,0,0,0,0,0,0,0,0,0,0,0,0,0,105,
+106,0,0,0,0,0,0,0,127,102,106,0,0,196,0,0,0,0,0,0,0,130,0,0,201,
+202,0,0,0,0,0,0,0,0,105,250,0,0,105,124,0,0,0,0,123,99,202,0,0,201,
+106,0,0,0,0,0,0,0,171,102,106,0,0,105,102,103,199,151,99,125,0,273,0,0,105,
+106,0,0,0,0,0,0,0,126,102,106,0,0,126,104,102,102,106,0,0,0,0,0,0,105,
+154,0,0,219,124,0,0,0,0,105,125,0,0,0,0,105,102,106,0,0,0,0,0,0,105,
+106,0,0,105,200,99,128,0,0,244,0,0,0,0,0,201,198,106,0,0,0,0,0,0,201,
+106,0,0,148,0,0,0,0,127,106,0,0,0,0,0,105,102,106,0,0,0,0,0,0,105,
+106,0,0,196,0,0,0,0,0,0,0,0,0,0,0,105,102,106,0,0,0,0,0,0,105,
+106,0,0,100,0,0,0,0,0,0,0,0,0,0,0,105,102,102,124,0,0,0,0,0,105,
+126,103,103,102,103,103,103,103,103,198,199,103,103,103,103,102,198,102,102,103,103,103,199,103,102
+</data>
+ </layer>
+ <layer id="3" name="layer2" width="25" height="15">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,435,0,0,388,0,0,0,0,0,0,343,0,0,0,389,390,
+412,0,415,0,0,0,0,0,0,459,0,0,0,0,0,0,0,0,0,0,0,0,0,0,388,
+0,0,0,0,0,0,0,0,0,0,344,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,416,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,392,
+0,0,0,0,0,0,0,0,0,341,341,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,438,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,344,462,0,0,342,0,0,0,0,0,341,341,342,0,0,0,
+0,0,0,0,0,0,0,0,0,343,0,0,0,0,0,341,344,0,392,0,0,342,0,0,0,
+411,0,0,0,0,0,0,0,0,388,343,0,0,0,391,439,440,442,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,463,464,466,0,0,0,0,0,0,0,
+342,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,342,0,0,0,0,0,0,0,
+342,0,0,0,0,0,0,0,344,0,0,0,0,0,0,341,341,0,0,0,0,0,0,0,0,
+342,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,341,0,390,0,0,0,0,0,0,
+0,0,344,0,0,0,0,341,0,0,0,0,341,341,341,342,0,0,0,389,388,0,0,0,392
+</data>
+ </layer>
+ <objectgroup id="4" name="object1">
+  <object id="1" name="Player" x="361.333" y="189.333">
+   <point/>
+  </object>
+  <object id="2" name="Lever" x="514.242" y="449.121" width="64" height="64" rotation="-90">
+   <properties>
+    <property name="channel" type="int" value="2"/>
+    <property name="variant" type="int" value="1"/>
+   </properties>
+  </object>
+  <object id="3" name="LevelExit" x="1346.24" y="705.212" width="128" height="128">
+   <properties>
+    <property name="location" value="Level3"/>
+    <property name="variant" type="int" value="2"/>
+   </properties>
+  </object>
+  <object id="4" name="Door" x="576.667" y="769.333" width="60" height="128">
+   <properties>
+    <property name="Open" type="bool" value="false"/>
+    <property name="channel" type="int" value="2"/>
+    <property name="variant" type="int" value="1"/>
+   </properties>
+  </object>
+  <object id="5" name="Door" x="836.667" y="190.667" width="60" height="128">
+   <properties>
+    <property name="Open" type="bool" value="true"/>
+    <property name="channel" type="int" value="2"/>
+    <property name="variant" type="int" value="1"/>
+   </properties>
+  </object>
+  <object id="6" name="Crystal" x="1522" y="423.333" width="64" height="64" rotation="90">
+   <properties>
+    <property name="variant" type="int" value="1"/>
+   </properties>
+   <ellipse/>
+  </object>
+  <object id="7" name="Crystal" x="1415" y="338" width="64" height="64" rotation="-10">
+   <properties>
+    <property name="variant" type="int" value="1"/>
+   </properties>
+   <ellipse/>
+  </object>
+  <object id="8" name="Crystal" x="1402.67" y="516.667" width="64" height="64" rotation="-40">
+   <properties>
+    <property name="variant" type="int" value="1"/>
+   </properties>
+   <ellipse/>
+  </object>
+  <object id="9" name="Crystal" x="1044" y="157" width="64" height="64" rotation="-30">
+   <properties>
+    <property name="variant" type="int" value="1"/>
+   </properties>
+   <ellipse/>
+  </object>
+  <object id="10" name="Crystal" x="1472" y="243" width="64" height="64" rotation="20">
+   <properties>
+    <property name="variant" type="int" value="1"/>
+   </properties>
+   <ellipse/>
+  </object>
+  <object id="11" name="Crystal" x="1295" y="371" width="64" height="64" rotation="180">
+   <properties>
+    <property name="variant" type="int" value="1"/>
+   </properties>
+   <ellipse/>
+  </object>
+  <object id="12" name="Crystal" x="106" y="584" width="64" height="64" rotation="40">
+   <properties>
+    <property name="variant" type="int" value="1"/>
+   </properties>
+   <ellipse/>
+  </object>
+  <object id="13" name="Gerald" x="1276.67" y="834" width="64" height="64">
+   <ellipse/>
+  </object>
+ </objectgroup>
+</map>
